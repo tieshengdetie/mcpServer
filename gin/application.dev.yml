@@ -1,0 +1,139 @@
+port: 9001
+salt: abcdef
+deploy: local
+# 数据库配置
+datasource:
+  driverName: mysql
+  host: rm-wz976878216hxs1yl0o.mysql.rds.aliyuncs.com
+  # 测试数据库内网地址
+  #  host: rm-wz976878216hxs1yl.mysql.rds.aliyuncs.com
+  port: 3306
+  database: message-center
+  username: message_center
+  password: hk6w%aGa2
+  charset: utf8mb4
+  loc: Asia/Shanghai
+
+
+#  driverName: mysql
+#  host: wz9q99i83cbphp2ngsl65.rwlb.rds.aliyuncs.com
+#  # 正式据库内网地址
+#  #host: pc-wz9q99i83cbphp2ng.rwlb.rds.aliyuncs.com
+#  port: 3306
+#  database: ai-learning
+#  username: ai_learning
+#  password: ashA%jah#a3
+#  charset: utf8mb4
+#  loc: Asia/Shanghai
+dreamEbagDatabase:
+  driverName: mysql
+  host: rm-wz976878216hxs1yl0o.mysql.rds.aliyuncs.com
+  # 测试数据库内网地址
+  #  host: rm-wz976878216hxs1yl.mysql.rds.aliyuncs.com
+  port: 3306
+  database: dreamebagadmin
+  username: dreamebagzaba
+  password: dreamEbagZAB1-B34a1aa
+  charset: utf8mb4
+  loc: Asia/Shanghai
+middlePlatDatabase:
+  driverName: mysql
+  host: rm-wz9q0fbp0zx22b3rluo.mysql.rds.aliyuncs.com
+  # 测试数据库内网地址
+  #  host: rm-wz976878216hxs1yl.mysql.rds.aliyuncs.com
+  port: 3306
+  database: education_platform_new
+  username: education_platform
+  password: Education_platform
+  charset: utf8mb4
+  loc: Asia/Shanghai
+
+#  driverName: mysql
+#  host: 127.0.0.1
+#  # 测试数据库内网地址
+#  #  host: rm-wz976878216hxs1yl.mysql.rds.aliyuncs.com
+#  port: 3306
+#  database: middle-platform
+#  username: root
+#  password: 123
+#  charset: utf8mb4
+#  loc: Asia/Shanghai
+dwsDataSource:
+  driverName: mysql
+  host: rm-wz976878216hxs1yl0o.mysql.rds.aliyuncs.com
+  # 测试数据库内网地址
+  #  host: rm-wz976878216hxs1yl.mysql.rds.aliyuncs.com
+  port: 3306
+  database: ai-learning
+  username: ai_learning
+  password: ashA%jah#a3
+  charset: utf8mb4
+  loc: Asia/Shanghai
+# grpc配置
+grpc:
+  localAddr: localhost:9001
+  remoteAddr: localhost:9001
+mongo:
+  default:
+    uri: mongodb://root:g9zkErI0DuHfrfOq@dds-wz9777a2c7b9dea41836-pub.mongodb.rds.aliyuncs.com:3717,dds-wz9777a2c7b9dea42131-pub.mongodb.rds.aliyuncs.com:3717/admin?replicaSet=mgset-2414731
+# 数仓接口配置
+dataWarehouse:
+  baseUrl: http://bigdata01.readboy.com:10073/easy-data-api/readboy_test
+  appKey: 92097fa9cd7d4b88b47d979776010010
+  appSecret: 2c1459ed8f3d430eb253d6c2d1f06510
+# 中台接口配置
+middleWare:
+  #  baseUrl: https://middleground-test.readboy.com
+  baseUrl: https://middleground.readboy.com
+middleWare-test:
+  baseUrl: https://middleground-test.readboy.com
+# 吴宏煜作业系统接口配置
+homeworkService:
+  baseUrl: https://api.ebag-test.readboy.com/ai-learn-pad
+# 旧题库接口配置
+questionBank:
+  baseUrl: https://wuyu-api-test.readboy.com
+# 中山题库接口配置
+dreamQuestionBank:
+  baseUrl: https://api.ebag-test.readboy.com/dream-question-bank
+  appId: ailearning
+  appSecret: 8bd6e8d42b8442cd930dbee5a6405ff46ce9aea5
+# 验证token
+verifyToken:
+  baseUrl: https://api.ebag-test.readboy.com/login
+# kafka 配置
+kafka:
+  #  brokers: alikafka-serverless-cn-bcd3st8pq01-1000.alikafka.aliyuncs.com:9093,alikafka-serverless-cn-bcd3st8pq01-2000.alikafka.aliyuncs.com:9093,alikafka-serverless-cn-bcd3st8pq01-3000.alikafka.aliyuncs.com:9093
+  #  topic: ai-learn-wrong-test
+  #  password: c3uTIX7cDlIGA0LMXhyfq65sxh5M9tCI
+  #  user: alikafka_serverless-cn-bcd3st8pq01
+  brokers: 172.16.1.40:9192,172.16.1.40:9292,172.16.1.40:9392
+  password: c3uTIX7cDlIGA0LMXhyfq65sxh5M9tCI
+  user: alikafka_serverless-cn-bcd3st8pq01
+#课程测试环境地址
+courseUrl: https://api.ebag-test.readboy.com/dream-question-bank
+#题库url
+topicUrl: https://api.ebag-test.readboy.com/dream-question-bank
+#学生推荐错题链接
+wrongQuestionUrl: http://api.ebag-test.readboy.com/ai-learn-pad
+#学生账号生成
+accountGenerator:
+  baseUrl: https://api.ebag.readboy.com/stuaccountgenerator
+  apiToken: ODRmNThkODFjZGMwNjExNzkxYzQzYmE2
+# redis配置
+redis:
+  host: localhost:6379
+  password: 123456
+# 阿里云千问模型配置
+aliYunModel:
+  baseUrl: https://dashscope.aliyuncs.com/compatible-mode
+  appKey: sk-f1aec03ebc8d416fab8e4122ea56fd39
+rabbitMq:
+  host: rabbitmq-serverless-cn-lf63srd1e0f.cn-shenzhen.amqp-5.net.mq.amqp.aliyuncs.com
+  userName: MjpyYWJiaXRtcS1zZXJ2ZXJsZXNzLWNuLWxmNjNzcmQxZTBmOkxUQUk1dFNYRmpEbmh5MUV3am1qVjk1cg==
+  password: Qjg4OEZCOTdCRDY5Q0I5MjU3ODk3NjYzRjU5QTVFRkRCOTQyNUM0RjoxNzE5MjI4NjAwOTg4
+dify:
+  baseUrl: http://172.16.1.205/v1
+  workFlowApiKey:
+    aiScoring: app-CecozZLTs7R0Qt5qmSqsjipX
+    autoArticle: app-T7jffbXZzT4ecDJ8sCFPYSC1
